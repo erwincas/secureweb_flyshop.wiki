@@ -6,7 +6,7 @@ There is also a docker image available for download. Saves time configuring the 
 Download and install docker and simply run `docker run -p 8080:8080 erwincas/secureweb` (might need su privileges). 
 
 ## Auto build (Debian and ubuntu only)
-The automated build script is available in the project root. Simply run `sh build.sh` and follow the instructions. **Needs the sudo command**
+The automated build script is available in the project root. Simply run `sh build.sh` and follow the instructions. **Needs the sudo command package**
 
 ## Manual build
 ### Requirements
