@@ -33,3 +33,4 @@ cmake ..
 make
 ./Secure_Programming
 ```
+After that connect to https://localhost:8080 to access the website.
