@@ -33,4 +33,4 @@ cmake ..
 make
 ./Secure_Programming
 ```
-After that connect to https://localhost:8080 to access the website.
+After that connect to https://localhost:8080 to access the website. (Database creation takes around 5 seconds)
