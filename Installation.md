@@ -22,7 +22,7 @@ All requirements (except libonion) can be satisfied by the apt-get util from deb
 * This repository
 
 ### Install guide
-Don't forget tot run `sudo ldconfig`after installing the onion library.
+Don't forget to run `sudo ldconfig`after installing the onion library.
 ```
 git clone https://github.com/erwincas/secureweb_flyshop.git
 cd secureweb_c
