@@ -9,6 +9,7 @@ When altering templates you obviously have to rebuild the project. When adding t
 * XSS Protection
 * SQL Injection Protection
 * Argon2 Password hashing
+All the security features are described in the commentary of the source code found under src.
 
 ## Known caveats
 The CSRF protection sometimes fails on different production systems. If this happens just retry the action you tried to perform. Sometimes a CSRF key is not generated in the session which means that it will be out of sync for 1 page load.
