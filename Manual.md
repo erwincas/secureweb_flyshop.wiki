@@ -9,6 +9,7 @@ When altering templates you obviously have to rebuild the project. When adding t
 * XSS Protection
 * SQL Injection Protection
 * Argon2 Password hashing
+
 All the security features are described in the commentary of the source code found under src.
 
 ## Known caveats
